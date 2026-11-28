@@ -25,18 +25,9 @@ fields:
   - datasette-lite
 review:
   score: 10.0
-  reviewed_by:
-    provider: nvidia-gemma-4-31b
-    model: nvidia_nim/google/gemma-4-31b-it
-  prompt_versions:
-    writer: 2.1.0
-    critic: 1.1.0
 generated_by:
   job: news-digest
   run_id: 4
-  provider: gemini-flash-lite
-  model: gemini/gemini-3.5-flash-lite
-  prompt_version: 2.1.0
 tags:
 - tooling
 - research

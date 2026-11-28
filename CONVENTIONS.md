@@ -55,15 +55,14 @@ A feed item's own fields:
 | `quote` | The passage of the source the summary rests on, word for word; absent on a newsletter issue |
 | `credit` | Licence or credit line the source requires, as its `config/sources.yaml` entry stated it when the item was read |
 | `fields` | What the `rss` tool read from the feed entry: `categories` (a list, empty when the feed lists none) and `author` (absent when the feed names none); no other key |
-| `review` | `score` (0 to 10, worked out by code from the Critic's verdicts), `reviewed_by` (`provider`, `model`), `prompt_versions` (`writer`, `critic`); absent on a newsletter issue |
-| `generated_by` | `job` and `run_id`; a news item adds the writer's `provider`, `model` and `prompt_version` (all three), a newsletter issue none of them, because code wrote it |
+| `review` | `score` (0 to 10, worked out by code from the Critic's verdicts); absent on a newsletter issue |
+| `generated_by` | `job` and `run_id`: the job run that wrote the record |
 
 - **The type is shared with `atlas-research-content`**, which holds the papers. Everything but
   `kind` and the newsletter fields is defined by `feed_item` in `schema/_shared.schema.json`, and
   that definition and those it refers to are kept word for word the same in both repositories.
-- `kind` decides the rest: a `news` item states `relevance`, `quote` and `review` and names a
-  model in `generated_by`; a `newsletter` issue states none of them and names its
-  `newsletter_source`.
+- `kind` decides the rest: a `news` item states `relevance`, `quote` and `review`; a `newsletter`
+  issue states none of them and names its `newsletter_source`.
 
 - `tags`: lowercase, hyphen-separated, from the closed list in `config/taxonomy/feed-tags.yaml`.
 - `updated`: ISO date the file was written.
@@ -117,8 +116,8 @@ A feed item's own fields:
   url or record, source, note, group}` copied by code from the feed or the library.
 - An item with `record` points at a library record (`<type>/<slug>`) in another repository; one
   with `url` points outside.
-- A model writes only the optional `## Introduction`. Its `generated_by` then adds `provider`,
-  `model` and `prompt_version`; without an introduction `generated_by` names the job and run only.
+- A model writes only the optional `## Introduction`; a week whose text did not pass review has an
+  issue without it.
 - An issue is written once for its week and not rewritten; a week with no additions and no items
   has no issue.
 

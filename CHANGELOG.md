@@ -22,10 +22,16 @@ moved, renamed or deleted: no value was added, and `updated` did not move.
   states no `relevance`; only a model's score is stored.
 - **Removed** the empty `fields.author` of 15 items whose feed names no author.
 - **Changed** `feed-item` to state its two sorts by `kind`: a `news` item requires `relevance`,
-  `quote`, `review` and a `generated_by` that names a model; a `newsletter` issue requires
-  `newsletter_source`, a `generated_by` with the job and run only, and none of the other three.
+  `quote` and `review`; a `newsletter` issue requires `newsletter_source` and none of the other
+  three.
 - **Changed** `review` and `generated_by` to shared definitions in `_shared.schema.json`, used
   by `feed-item` and `atlas-weekly-issue`.
+- **Removed** the model, provider and prompt-version fields. `review` is `score` only, and
+  `generated_by` is `job` and `run_id` only, on every record: `review.reviewed_by`,
+  `review.prompt_versions`, `generated_by.provider`, `generated_by.model` and
+  `generated_by.prompt_version` are gone, and so are the `generated_by_code` and
+  `generated_by_model` definitions. Breaking: a record that still holds one of them is refused.
+  The 18 `feed-item` records of kind `news` lost the five fields; no other value changed.
 - **Changed** `newsletter-source.cadence` to an enum (`daily`, `weekly`, `monthly`) and
   **added** `cadence_note` for a rhythm one word does not say. Latent Space's sentence moved
   to `cadence_note` word for word; `weekly` stays on two records.

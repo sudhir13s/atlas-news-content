@@ -44,59 +44,21 @@
     "review": {
       "type": "object",
       "description": "agent-owned: what the Critic concluded about a model-written text. Identical in atlas-research-content and atlas-news-content",
-      "required": ["score", "reviewed_by", "prompt_versions"],
+      "required": ["score"],
       "additionalProperties": false,
       "properties": {
-        "score": { "type": "number", "minimum": 0, "maximum": 10, "description": "0 to 10, worked out by code from the Critic's verdicts" },
-        "reviewed_by": {
-          "type": "object",
-          "required": ["provider", "model"],
-          "additionalProperties": false,
-          "properties": {
-            "provider": { "type": "string", "minLength": 1 },
-            "model": { "type": "string", "minLength": 1 }
-          }
-        },
-        "prompt_versions": {
-          "type": "object",
-          "required": ["writer", "critic"],
-          "additionalProperties": false,
-          "properties": {
-            "writer": { "type": "string", "minLength": 1 },
-            "critic": { "type": "string", "minLength": 1 }
-          }
-        }
+        "score": { "type": "number", "minimum": 0, "maximum": 10, "description": "0 to 10, worked out by code from the Critic's verdicts" }
       }
     },
-    "generated_by_code": {
+    "generated_by": {
       "type": "object",
-      "description": "agent-owned: the job run that wrote a record code copied from its source; no model wrote any of it. Identical in atlas-research-content and atlas-news-content",
+      "description": "agent-owned: the job run that wrote the record. Identical in atlas-research-content and atlas-news-content",
       "required": ["job", "run_id"],
       "additionalProperties": false,
       "properties": {
         "job": { "type": "string", "minLength": 1 },
         "run_id": { "type": "integer", "minimum": 0 }
       }
-    },
-    "generated_by_model": {
-      "type": "object",
-      "description": "agent-owned: the job run that wrote a record's text, with the provider, model and prompt version that wrote it. Identical in atlas-research-content and atlas-news-content",
-      "required": ["job", "run_id", "provider", "model", "prompt_version"],
-      "additionalProperties": false,
-      "properties": {
-        "job": { "type": "string", "minLength": 1 },
-        "run_id": { "type": "integer", "minimum": 0 },
-        "provider": { "type": "string", "minLength": 1 },
-        "model": { "type": "string", "minLength": 1 },
-        "prompt_version": { "type": "string", "minLength": 1 }
-      }
-    },
-    "generated_by": {
-      "description": "agent-owned: the job run that wrote the record; it names a provider, model and prompt version exactly when a model wrote text in it",
-      "oneOf": [
-        { "$ref": "#/$defs/generated_by_code" },
-        { "$ref": "#/$defs/generated_by_model" }
-      ]
     },
     "arxiv_fields": {
       "type": "object",
@@ -189,12 +151,10 @@
           "description": "an item a model wrote states its score, quote and review; an item code copied states none of them",
           "oneOf": [
             {
-              "required": ["relevance", "quote", "review"],
-              "properties": { "generated_by": { "$ref": "#/$defs/generated_by_model" } }
+              "required": ["relevance", "quote", "review"]
             },
             {
               "properties": {
-                "generated_by": { "$ref": "#/$defs/generated_by_code" },
                 "relevance": false,
                 "quote": false,
                 "review": false
