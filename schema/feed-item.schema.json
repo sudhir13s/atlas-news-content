@@ -35,15 +35,13 @@
       "description": "a newsletter issue: copied from the publisher's feed by code",
       "required": ["newsletter_source"],
       "properties": {
-        "kind": { "const": "newsletter" },
-        "generated_by": { "$ref": "_shared.schema.json#/$defs/generated_by_code" }
+        "kind": { "const": "newsletter" }
       }
     },
     {
       "description": "a news item: ranked, tagged and summarized by a model",
       "properties": {
         "kind": { "const": "news" },
-        "generated_by": { "$ref": "_shared.schema.json#/$defs/generated_by_model" },
         "newsletter_source": false,
         "series": false,
         "series_issue": false

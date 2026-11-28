@@ -20,14 +20,9 @@ fields:                           # what the rss tool read from the feed entry
   categories: ["<category>"]      # [] when the feed lists none
 review:                           # left out on a newsletter issue
   score: 10.0                     # the Critic's score, 0 to 10
-  reviewed_by: { provider: "<provider>", model: "<model>" }
-  prompt_versions: { writer: "<version>", critic: "<version>" }
 generated_by:
   job: news-digest
   run_id: 1
-  provider: "<provider>"          # provider, model and prompt_version are all left out when code wrote the record
-  model: "<model>"
-  prompt_version: "<version>"
 tags: [<tag>]
 updated: <YYYY-MM-DD>
 sources:

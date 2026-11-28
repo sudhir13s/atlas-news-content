@@ -18,9 +18,6 @@ sections:
 generated_by:
   job: atlas-weekly
   run_id: <run number>
-  provider: <provider>        # provider, model and prompt_version are left out when no introduction was written
-  model: <model>
-  prompt_version: <version>
 tags: [atlas-weekly]
 updated: <YYYY-MM-DD>
 sources:
