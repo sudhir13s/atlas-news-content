@@ -2,7 +2,7 @@
 id: feed-item/2026-11-16-import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subter-1ac8bff4
 type: feed-item
 slug: 2026-11-16-import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subter-1ac8bff4
-schema_version: 2.0
+schema_version: 3.0
 title: 'Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development'
 kind: news
 url: https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development
@@ -10,17 +10,20 @@ source: Import AI
 source_tool: rss
 published_at: '2026-11-16T14:01:15+00:00'
 relevance: 9
-quote: FrontierML shows that today’s powerful AI systems are getting increasingly adept at doing this for ML research.
 credit: Public feed; link back to the original post and credit Jack Clark.
 fields:
   author: Jack Clark
   categories:
   - Uncategorized
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - FrontierML shows that today’s powerful AI systems are getting increasingly adept at doing this for ML research.
 tags:
 - models
 - research

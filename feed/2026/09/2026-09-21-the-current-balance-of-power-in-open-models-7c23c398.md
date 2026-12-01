@@ -2,7 +2,7 @@
 id: feed-item/2026-09-21-the-current-balance-of-power-in-open-models-7c23c398
 type: feed-item
 slug: 2026-09-21-the-current-balance-of-power-in-open-models-7c23c398
-schema_version: 2.0
+schema_version: 3.0
 title: The current balance of power in open models
 kind: newsletter
 url: https://interconnects.ai/p/the-current-balance-of-power-in-open
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original post and credit Nathan Lambert.
 fields:
   author: Nathan Lambert
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

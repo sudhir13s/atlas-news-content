@@ -2,7 +2,7 @@
 id: feed-item/2026-11-10-ainews-fable-5-2-retakes-world-1-llm-spot-as-ant-ipo-roadsho-8915e46a
 type: feed-item
 slug: 2026-11-10-ainews-fable-5-2-retakes-world-1-llm-spot-as-ant-ipo-roadsho-8915e46a
-schema_version: 2.0
+schema_version: 3.0
 title: '[AINews] Fable 5.2 retakes World #1 LLM spot as $ANT IPO roadshow begins'
 kind: newsletter
 url: https://latent.space/p/ainews-fable-5-2-retakes-world-1-llm-spot-as-ant-ipo-roadshow-begins
@@ -16,9 +16,6 @@ fields:
   author: swyx .ai
   categories:
   - 'ainews: weekday roundups'
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

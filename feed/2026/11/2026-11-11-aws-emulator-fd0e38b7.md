@@ -2,7 +2,7 @@
 id: feed-item/2026-11-11-aws-emulator-fd0e38b7
 type: feed-item
 slug: 2026-11-11-aws-emulator-fd0e38b7
-schema_version: 2.0
+schema_version: 3.0
 title: aws-emulator
 kind: news
 url: https://simonwillison.net/2026/Nov/11/aws-emulator
@@ -10,7 +10,6 @@ source: Simon Willison
 source_tool: rss
 published_at: '2026-11-11T21:18:30+00:00'
 relevance: 7
-quote: It's written in Rust by a huge swarm of agents - 29,684 commits in the first three weeks of the project.
 credit: Public feed; link back to the original post and credit Simon Willison.
 fields:
   categories:
@@ -24,11 +23,15 @@ fields:
   - generative-ai
   - llms
   - agentic-engineering
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - It's written in Rust by a huge swarm of agents - 29,684 commits in the first three weeks of the project.
 tags:
 - agents
 - tooling

@@ -2,7 +2,7 @@
 id: feed-item/2026-11-12-ainews-d-day-decision-models-day-fd1e2e3d
 type: feed-item
 slug: 2026-11-12-ainews-d-day-decision-models-day-fd1e2e3d
-schema_version: 2.0
+schema_version: 3.0
 title: '[AINews] D-Day (Decision Models Day)'
 kind: newsletter
 url: https://latent.space/p/ainews-d-day-decision-models-day
@@ -16,9 +16,6 @@ fields:
   author: swyx .ai
   categories:
   - 'ainews: weekday roundups'
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

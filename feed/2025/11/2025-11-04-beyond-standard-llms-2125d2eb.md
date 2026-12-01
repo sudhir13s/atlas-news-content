@@ -2,7 +2,7 @@
 id: feed-item/2025-11-04-beyond-standard-llms-2125d2eb
 type: feed-item
 slug: 2025-11-04-beyond-standard-llms-2125d2eb
-schema_version: 2.0
+schema_version: 3.0
 title: Beyond Standard LLMs
 kind: newsletter
 url: https://magazine.sebastianraschka.com/p/beyond-standard-llms
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original post and credit Sebastian Raschka
 fields:
   author: Sebastian Raschka, PhD
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

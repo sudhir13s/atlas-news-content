@@ -2,7 +2,7 @@
 id: feed-item/2026-11-09-import-ai-480-self-sustaining-space-economies-ai-for-science-f212b578
 type: feed-item
 slug: 2026-11-09-import-ai-480-self-sustaining-space-economies-ai-for-science-f212b578
-schema_version: 2.0
+schema_version: 3.0
 title: 'Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence'
 kind: newsletter
 url: https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence
@@ -15,9 +15,6 @@ fields:
   author: Jack Clark
   categories:
   - Uncategorized
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

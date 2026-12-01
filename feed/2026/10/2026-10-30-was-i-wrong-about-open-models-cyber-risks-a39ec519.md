@@ -2,7 +2,7 @@
 id: feed-item/2026-10-30-was-i-wrong-about-open-models-cyber-risks-a39ec519
 type: feed-item
 slug: 2026-10-30-was-i-wrong-about-open-models-cyber-risks-a39ec519
-schema_version: 2.0
+schema_version: 3.0
 title: Was I wrong about open models & cyber risks?
 kind: newsletter
 url: https://interconnects.ai/p/was-i-wrong-about-open-models-and
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original post and credit Nathan Lambert.
 fields:
   author: Nathan Lambert
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

@@ -2,7 +2,7 @@
 id: feed-item/2026-11-13-ai-ambition-artcraft-cloned-photoshop-and-now-wants-to-rebui-17c4dede
 type: feed-item
 slug: 2026-11-13-ai-ambition-artcraft-cloned-photoshop-and-now-wants-to-rebui-17c4dede
-schema_version: 2.0
+schema_version: 3.0
 title: 'AI Ambition: ArtCraft Cloned Photoshop and Now Wants to "Rebuild Everything"'
 kind: newsletter
 url: https://latent.space/p/artcraft
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original item and credit Latent Space.
 fields:
   author: Richard MacManus
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

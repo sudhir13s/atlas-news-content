@@ -2,7 +2,7 @@
 id: feed-item/2025-12-03-from-deepseek-v3-to-v3-2-architecture-sparse-attention-and-r-f29a804a
 type: feed-item
 slug: 2025-12-03-from-deepseek-v3-to-v3-2-architecture-sparse-attention-and-r-f29a804a
-schema_version: 2.0
+schema_version: 3.0
 title: 'From DeepSeek V3 to V3.2: Architecture, Sparse Attention, and RL Updates'
 kind: newsletter
 url: https://magazine.sebastianraschka.com/p/technical-deepseek
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original post and credit Sebastian Raschka
 fields:
   author: Sebastian Raschka, PhD
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

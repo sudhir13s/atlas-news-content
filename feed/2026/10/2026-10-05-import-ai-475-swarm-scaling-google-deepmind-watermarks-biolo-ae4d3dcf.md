@@ -2,7 +2,7 @@
 id: feed-item/2026-10-05-import-ai-475-swarm-scaling-google-deepmind-watermarks-biolo-ae4d3dcf
 type: feed-item
 slug: 2026-10-05-import-ai-475-swarm-scaling-google-deepmind-watermarks-biolo-ae4d3dcf
-schema_version: 2.0
+schema_version: 3.0
 title: 'Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy'
 kind: newsletter
 url: https://jack-clark.net/2026/10/05/import-ai-475-swarm-scaling-google-deepmind-watermarks-biology-and-the-ai-science-economy
@@ -15,9 +15,6 @@ fields:
   author: Jack Clark
   categories:
   - Uncategorized
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

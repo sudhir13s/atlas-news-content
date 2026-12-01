@@ -2,7 +2,7 @@
 id: feed-item/2026-09-21-import-ai-473-the-uss-superintelligence-strategy-human-brain-f541d802
 type: feed-item
 slug: 2026-09-21-import-ai-473-the-uss-superintelligence-strategy-human-brain-f541d802
-schema_version: 2.0
+schema_version: 3.0
 title: 'Import AI 473: The US’s superintelligence strategy; human brain in a mouse skull; and machine hermeneutics'
 kind: newsletter
 url: https://jack-clark.net/2026/09/21/import-ai-473-the-uss-superintelligence-strategy-human-brain-in-a-mouse-skull-and-machine-hermeneutics
@@ -15,9 +15,6 @@ fields:
   author: Jack Clark
   categories:
   - Uncategorized
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

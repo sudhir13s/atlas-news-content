@@ -2,7 +2,7 @@
 id: feed-item/2026-08-22-how-claude-watermarks-ai-generated-text-ec1dae1d
 type: feed-item
 slug: 2026-08-22-how-claude-watermarks-ai-generated-text-ec1dae1d
-schema_version: 2.0
+schema_version: 3.0
 title: How Claude Watermarks AI-Generated Text
 kind: newsletter
 url: https://magazine.sebastianraschka.com/p/claude-watermarking
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original post and credit Sebastian Raschka
 fields:
   author: Sebastian Raschka, PhD
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

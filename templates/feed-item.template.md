@@ -2,7 +2,7 @@
 id: feed-item/<YYYY-MM-DD>-<title-words>-<8-hex-of-url-hash>
 type: feed-item
 slug: <YYYY-MM-DD>-<title-words>-<8-hex-of-url-hash>
-schema_version: 2.0               # the schema's current version; the schema refuses any other
+schema_version: 3.0               # the schema's current version; the schema refuses any other
 title: "<Title of the item as the source published it>"
 kind: news                        # news | newsletter
 url: "<canonical address>"
@@ -13,16 +13,15 @@ series: "<series name>"           # only on kind newsletter, when the title matc
 series_issue: 25                  # only with a numbered (title_pattern) series: the number found in the title
 published_at: "<YYYY-MM-DDTHH:MM:SS+00:00>"   # UTC; null when the source gave no date
 relevance: 7                      # 0 to 10, a model's score; left out on a newsletter issue, which no one scored
-quote: "<the passage of the source the summary rests on, word for word>"   # left out on a newsletter issue
 credit: "<licence or credit line the source requires>"
 fields:                           # what the rss tool read from the feed entry
   author: "<author>"              # left out when the feed names none
   categories: ["<category>"]      # [] when the feed lists none
-review:                           # left out on a newsletter issue
-  score: 10.0                     # the Critic's score, 0 to 10
-generated_by:
-  job: news-digest
-  run_id: 1
+provenance:                       # left out on a newsletter issue, which code copied
+  generated_by: { job: news-digest, run_id: 1 }
+  review: { score: 10.0 }         # the Critic's score, 0 to 10
+  quotes:
+    summary: ["<the passage of the source the summary rests on, word for word>"]
 tags: [<tag>]
 updated: <YYYY-MM-DD>
 sources:

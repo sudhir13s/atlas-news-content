@@ -2,7 +2,7 @@
 id: feed-item/2026-10-26-import-ai-478-math-for-alignment-programbench-and-mirendil-s-e582ebff
 type: feed-item
 slug: 2026-10-26-import-ai-478-math-for-alignment-programbench-and-mirendil-s-e582ebff
-schema_version: 2.0
+schema_version: 3.0
 title: 'Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means'
 kind: newsletter
 url: https://jack-clark.net/2026/10/26/import-ai-478-math-for-alignment-programbench-and-mirendil-shows-what-rsi-means
@@ -15,9 +15,6 @@ fields:
   author: Jack Clark
   categories:
   - Uncategorized
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

@@ -2,7 +2,7 @@
 id: feed-item/2026-10-12-import-ai-476-creativity-and-rsi-worse-than-china-open-weigh-1ff94489
 type: feed-item
 slug: 2026-10-12-import-ai-476-creativity-and-rsi-worse-than-china-open-weigh-1ff94489
-schema_version: 2.0
+schema_version: 3.0
 title: 'Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space'
 kind: newsletter
 url: https://jack-clark.net/2026/10/12/import-ai-476-creativity-and-rsi-worse-than-china-open-weight-models-ai-goes-to-space
@@ -15,9 +15,6 @@ fields:
   author: Jack Clark
   categories:
   - Uncategorized
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

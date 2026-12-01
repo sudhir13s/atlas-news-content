@@ -2,7 +2,7 @@
 id: feed-item/2026-03-22-a-visual-guide-to-attention-variants-in-modern-llms-4bd90b22
 type: feed-item
 slug: 2026-03-22-a-visual-guide-to-attention-variants-in-modern-llms-4bd90b22
-schema_version: 2.0
+schema_version: 3.0
 title: A Visual Guide to Attention Variants in Modern LLMs
 kind: newsletter
 url: https://magazine.sebastianraschka.com/p/visual-attention-variants
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original post and credit Sebastian Raschka
 fields:
   author: Sebastian Raschka, PhD
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

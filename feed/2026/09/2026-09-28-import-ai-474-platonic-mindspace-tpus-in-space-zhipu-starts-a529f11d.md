@@ -2,7 +2,7 @@
 id: feed-item/2026-09-28-import-ai-474-platonic-mindspace-tpus-in-space-zhipu-starts-a529f11d
 type: feed-item
 slug: 2026-09-28-import-ai-474-platonic-mindspace-tpus-in-space-zhipu-starts-a529f11d
-schema_version: 2.0
+schema_version: 3.0
 title: 'Import AI 474: Platonic mindspace; TPUs in space; Zhipu starts an outer RSI loop'
 kind: newsletter
 url: https://jack-clark.net/2026/09/28/import-ai-474-platonic-mindspace-tpus-in-space-zhipu-starts-an-outer-rsi-loop
@@ -15,9 +15,6 @@ fields:
   author: Jack Clark
   categories:
   - Uncategorized
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

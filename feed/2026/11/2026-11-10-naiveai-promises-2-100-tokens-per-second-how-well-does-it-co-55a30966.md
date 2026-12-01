@@ -2,7 +2,7 @@
 id: feed-item/2026-11-10-naiveai-promises-2-100-tokens-per-second-how-well-does-it-co-55a30966
 type: feed-item
 slug: 2026-11-10-naiveai-promises-2-100-tokens-per-second-how-well-does-it-co-55a30966
-schema_version: 2.0
+schema_version: 3.0
 title: NaiveAI Promises 2,100 Tokens per Second. How Well Does It Code?
 kind: newsletter
 url: https://latent.space/p/naiveai
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original item and credit Latent Space.
 fields:
   author: Gabriele Beltramo
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

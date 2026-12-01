@@ -22,7 +22,7 @@ It is the `news` domain of a multi-repo reference library
 
 | Type | Folder | What it captures |
 |------|--------|------------------|
-| `feed-item` | `feed/<year>/<month>/` | One news item or newsletter issue: source facts copied by code, plus (except for a newsletter issue) a summary, why it matters, the supporting quote, relevance, review score and provenance. A newsletter issue holds the feed's title, link, date and short description only |
+| `feed-item` | `feed/<year>/<month>/` | One news item or newsletter issue: source facts copied by code, plus (except for a newsletter issue) a summary, why it matters, relevance, and the `provenance` of the summary (its supporting quote, review score and the run that wrote it). A newsletter issue holds the feed's title, link, date and short description only |
 | `newsletter-source` | `newsletters/` | One newsletter the feed follows: publisher, homepage, feed address, stated cadence, language, and a short factual overview |
 | `atlas-weekly-issue` | `issues/` | One weekly issue of Atlas Weekly: the week's added library records, top headlines, papers and newsletter issues as linked lists, assembled by code, and an optional model-written introduction |
 

@@ -2,7 +2,7 @@
 id: feed-item/2026-11-10-designing-for-agents-zeno-rocha-resend-93ae92fe
 type: feed-item
 slug: 2026-11-10-designing-for-agents-zeno-rocha-resend-93ae92fe
-schema_version: 2.0
+schema_version: 3.0
 title: Designing for Agents — Zeno Rocha, Resend
 kind: newsletter
 url: https://latent.space/p/resend
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original item and credit Latent Space.
 fields:
   author: swyx .ai
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

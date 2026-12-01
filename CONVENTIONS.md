@@ -32,12 +32,15 @@ this file is the `news`-domain instance.
 Base fields on every file: `id`, `type`, `slug`, `schema_version`, `title`, `tags`, `updated`,
 `sources`. Keys are `snake_case`.
 
-- `schema_version`: the version of the type's schema. Every schema fixes the value (`2.0`) and a
-  record with any other is refused; a breaking change raises it and converts every record.
+- `schema_version`: the version of the type's schema. Every schema fixes the value (`3.0` for
+  `feed-item` and `atlas-weekly-issue`, `2.0` for `newsletter-source`) and a record with any other
+  is refused; a breaking change raises it and converts every record.
 - **No unknown fields** on any type, at the top level or inside a block of fixed shape.
 - **A value that is not known is absent.** No empty text, zero or placeholder stands in for it.
-- `review` and `generated_by` are defined once, in `schema/_shared.schema.json`, for every type
-  that carries them.
+- **Model-written text carries one `provenance` block**, defined once in
+  `schema/_shared.schema.json` and identical in every atlas content repository: `quotes` (each
+  written text field, by its section heading in snake_case, mapped to the source spans it rests
+  on), and the Critic's `review` with the `generated_by` job run. A record code copied has none.
 
 A feed item's own fields:
 
@@ -52,17 +55,15 @@ A feed item's own fields:
 | `series_issue` | Only with `series`, and only for a `title_pattern` series: the issue number the pattern found in the title, copied by code |
 | `published_at` | UTC timestamp the source published it; `null` if unknown |
 | `relevance` | Integer 0 to 10, a model's score; absent on a newsletter issue, which no one scored |
-| `quote` | The passage of the source the summary rests on, word for word; absent on a newsletter issue |
 | `credit` | Licence or credit line the source requires, as its `config/sources.yaml` entry stated it when the item was read |
 | `fields` | What the `rss` tool read from the feed entry: `categories` (a list, empty when the feed lists none) and `author` (absent when the feed names none); no other key |
-| `review` | `score` (0 to 10, worked out by code from the Critic's verdicts); absent on a newsletter issue |
-| `generated_by` | `job` and `run_id`: the job run that wrote the record |
+| `provenance` | The evidence of the summary: `quotes.summary` (the passage of the source it rests on, word for word), `review.score` (0 to 10, worked out by code from the Critic's verdicts) and `generated_by` (`job`, `run_id`); absent on a newsletter issue |
 
 - **The type is shared with `atlas-research-content`**, which holds the papers. Everything but
   `kind` and the newsletter fields is defined by `feed_item` in `schema/_shared.schema.json`, and
   that definition and those it refers to are kept word for word the same in both repositories.
-- `kind` decides the rest: a `news` item states `relevance`, `quote` and `review`; a `newsletter`
-  issue states none of them and names its `newsletter_source`.
+- `kind` decides the rest: a `news` item states `relevance` and `provenance`; a `newsletter`
+  issue states neither and names its `newsletter_source`.
 
 - `tags`: lowercase, hyphen-separated, from the closed list in `config/taxonomy/feed-tags.yaml`.
 - `updated`: ISO date the file was written.
@@ -116,8 +117,8 @@ A feed item's own fields:
   url or record, source, note, group}` copied by code from the feed or the library.
 - An item with `record` points at a library record (`<type>/<slug>`) in another repository; one
   with `url` points outside.
-- A model writes only the optional `## Introduction`; a week whose text did not pass review has an
-  issue without it.
+- A model writes only the optional `## Introduction`, with its `provenance` (quotes keyed
+  `introduction`); a week whose text did not pass review has an issue without either.
 - An issue is written once for its week and not rewritten; a week with no additions and no items
   has no issue.
 
@@ -134,6 +135,6 @@ A newsletter source has one section, `## Overview`. An Atlas Weekly issue has th
 
 ## Sourcing
 
-Open-source-first, zero plagiarism. The summary is original text; only the short `quote` is
-verbatim, and it is checked against the source. Every item links back to its source and keeps its
+Open-source-first, zero plagiarism. The summary is original text; only the short quote in
+`provenance.quotes` is verbatim, and it is checked against the source. Every item links back to its source and keeps its
 credit line.

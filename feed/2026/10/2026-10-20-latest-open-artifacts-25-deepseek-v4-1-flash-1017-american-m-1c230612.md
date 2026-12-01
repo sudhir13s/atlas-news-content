@@ -2,7 +2,7 @@
 id: feed-item/2026-10-20-latest-open-artifacts-25-deepseek-v4-1-flash-1017-american-m-1c230612
 type: feed-item
 slug: 2026-10-20-latest-open-artifacts-25-deepseek-v4-1-flash-1017-american-m-1c230612
-schema_version: 2.0
+schema_version: 3.0
 title: 'Latest open artifacts (#25): DeepSeek V4.1 Flash 1017, American-made models, and new regulatory controls in the US & China'
 kind: newsletter
 url: https://interconnects.ai/p/latest-open-artifacts-25-deepseek
@@ -16,9 +16,6 @@ credit: Public feed; link back to the original post and credit Nathan Lambert.
 fields:
   author: Florian Brand
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

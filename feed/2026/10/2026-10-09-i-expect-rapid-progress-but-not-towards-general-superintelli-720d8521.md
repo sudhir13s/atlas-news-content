@@ -2,7 +2,7 @@
 id: feed-item/2026-10-09-i-expect-rapid-progress-but-not-towards-general-superintelli-720d8521
 type: feed-item
 slug: 2026-10-09-i-expect-rapid-progress-but-not-towards-general-superintelli-720d8521
-schema_version: 2.0
+schema_version: 3.0
 title: I expect rapid progress but not towards general superintelligence
 kind: newsletter
 url: https://interconnects.ai/p/i-expect-rapid-progress-but-not-towards
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original post and credit Nathan Lambert.
 fields:
   author: Nathan Lambert
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:
