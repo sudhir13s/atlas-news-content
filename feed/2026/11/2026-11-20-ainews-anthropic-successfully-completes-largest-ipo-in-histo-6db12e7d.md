@@ -2,7 +2,7 @@
 id: feed-item/2026-11-20-ainews-anthropic-successfully-completes-largest-ipo-in-histo-6db12e7d
 type: feed-item
 slug: 2026-11-20-ainews-anthropic-successfully-completes-largest-ipo-in-histo-6db12e7d
-schema_version: 2.0
+schema_version: 3.0
 title: '[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T'
 kind: newsletter
 url: https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t
@@ -16,9 +16,6 @@ fields:
   author: swyx .ai
   categories:
   - 'ainews: weekday roundups'
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

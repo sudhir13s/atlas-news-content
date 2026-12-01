@@ -2,7 +2,7 @@
 id: feed-item/2026-11-15-understanding-positional-embeddings-in-modern-llms-eba8c048
 type: feed-item
 slug: 2026-11-15-understanding-positional-embeddings-in-modern-llms-eba8c048
-schema_version: 2.0
+schema_version: 3.0
 title: Understanding Positional Embeddings in Modern LLMs
 kind: news
 url: https://magazine.sebastianraschka.com/p/understanding-positional-embeddings
@@ -10,16 +10,19 @@ source: Ahead of AI
 source_tool: rss
 published_at: '2026-11-15T12:10:37+00:00'
 relevance: 7
-quote: This article explains how LLMs encode and process token position information by covering classic and contemporary methods like RoPE.
 credit: Public feed; link back to the original post and credit Sebastian Raschka.
 fields:
   author: Sebastian Raschka, PhD
   categories: []
-review:
-  score: 7.5
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 7.5
+  quotes:
+    summary:
+    - This article explains how LLMs encode and process token position information by covering classic and contemporary methods like RoPE.
 tags:
 - models
 - research

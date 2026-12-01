@@ -2,7 +2,7 @@
 id: feed-item/2026-10-19-import-ai-477-in-which-i-tell-the-imf-the-singularity-has-be-41c86770
 type: feed-item
 slug: 2026-10-19-import-ai-477-in-which-i-tell-the-imf-the-singularity-has-be-41c86770
-schema_version: 2.0
+schema_version: 3.0
 title: 'Import AI 477: In which I tell the IMF the Singularity has begun'
 kind: newsletter
 url: https://jack-clark.net/2026/10/19/import-ai-477-in-which-i-tell-the-imf-the-singularity-has-begun
@@ -15,9 +15,6 @@ fields:
   author: Jack Clark
   categories:
   - Uncategorized
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

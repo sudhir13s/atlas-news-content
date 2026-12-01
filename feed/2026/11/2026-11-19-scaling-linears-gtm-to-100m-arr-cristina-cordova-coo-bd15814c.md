@@ -2,7 +2,7 @@
 id: feed-item/2026-11-19-scaling-linears-gtm-to-100m-arr-cristina-cordova-coo-bd15814c
 type: feed-item
 slug: 2026-11-19-scaling-linears-gtm-to-100m-arr-cristina-cordova-coo-bd15814c
-schema_version: 2.0
+schema_version: 3.0
 title: Scaling Linear’s GTM to $100M ARR — Cristina Cordova, COO
 kind: newsletter
 url: https://latent.space/p/linear-scaling
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original item and credit Latent Space.
 fields:
   author: Basil Chatha
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

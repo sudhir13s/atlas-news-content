@@ -2,7 +2,7 @@
 id: feed-item/2026-01-24-categories-of-inference-time-scaling-for-improved-llm-reason-cef9ff40
 type: feed-item
 slug: 2026-01-24-categories-of-inference-time-scaling-for-improved-llm-reason-cef9ff40
-schema_version: 2.0
+schema_version: 3.0
 title: Categories of Inference-Time Scaling for Improved LLM Reasoning
 kind: newsletter
 url: https://magazine.sebastianraschka.com/p/categories-of-inference-time-scaling
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original post and credit Sebastian Raschka
 fields:
   author: Sebastian Raschka, PhD
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

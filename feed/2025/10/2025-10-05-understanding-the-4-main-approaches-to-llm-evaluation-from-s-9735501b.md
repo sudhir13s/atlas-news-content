@@ -2,7 +2,7 @@
 id: feed-item/2025-10-05-understanding-the-4-main-approaches-to-llm-evaluation-from-s-9735501b
 type: feed-item
 slug: 2025-10-05-understanding-the-4-main-approaches-to-llm-evaluation-from-s-9735501b
-schema_version: 2.0
+schema_version: 3.0
 title: Understanding the 4 Main Approaches to LLM Evaluation (From Scratch)
 kind: newsletter
 url: https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original post and credit Sebastian Raschka
 fields:
   author: Sebastian Raschka, PhD
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

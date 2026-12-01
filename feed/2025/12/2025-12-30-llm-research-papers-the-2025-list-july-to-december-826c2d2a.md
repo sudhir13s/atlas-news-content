@@ -2,7 +2,7 @@
 id: feed-item/2025-12-30-llm-research-papers-the-2025-list-july-to-december-826c2d2a
 type: feed-item
 slug: 2025-12-30-llm-research-papers-the-2025-list-july-to-december-826c2d2a
-schema_version: 2.0
+schema_version: 3.0
 title: 'LLM Research Papers: The 2025 List (July to December)'
 kind: newsletter
 url: https://magazine.sebastianraschka.com/p/llm-research-papers-2025-part2
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original post and credit Sebastian Raschka
 fields:
   author: Sebastian Raschka, PhD
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

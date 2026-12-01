@@ -5,6 +5,23 @@ All notable changes to `atlas-news-content`. Grouped by schema version / release
 
 ## [Unreleased]
 
+### Schema 3.0 for `feed-item` and `atlas-weekly-issue`: one `provenance` block (breaking)
+
+Every feed item was converted by a one-off script that only moved values: no text changed and
+`updated` was left alone.
+
+- **Added** `provenance` to `schema/_shared.schema.json`, the same definition in every atlas
+  content repository: `quotes` (each written text field mapped to a list of source spans), and
+  `generated_by` (`job`, `run_id`) with `review` (`score`), stated together on text a job wrote.
+  The separate `review` and `generated_by` definitions are removed.
+- **Changed** `feed-item`: `quote`, `review` and `generated_by` moved into `provenance`, the quote
+  under `quotes.summary` (18 news items). A newsletter issue, which code copied, states neither
+  `relevance` nor `provenance` and no longer names its run (67 issues lost `generated_by`; the
+  commit names the run).
+- **Changed** `atlas-weekly-issue`: `generated_by` is no longer required; an issue with an
+  `## Introduction` carries `provenance` with the quote under `quotes.introduction`. No issue
+  record existed yet.
+
 ### Schema 2.0 (strict schemas, checked versions; breaking)
 
 Every record was converted by the consumer's `atlas migrate news-restructure`. A step only

@@ -2,7 +2,7 @@
 id: feed-item/2026-06-06-llm-research-papers-the-2026-list-january-to-may-31775d7b
 type: feed-item
 slug: 2026-06-06-llm-research-papers-the-2026-list-january-to-may-31775d7b
-schema_version: 2.0
+schema_version: 3.0
 title: 'LLM Research Papers: The 2026 List (January to May)'
 kind: newsletter
 url: https://magazine.sebastianraschka.com/p/llm-research-papers-2026-part1
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original post and credit Sebastian Raschka
 fields:
   author: Sebastian Raschka, PhD
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

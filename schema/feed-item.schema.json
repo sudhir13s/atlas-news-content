@@ -9,7 +9,7 @@
   ],
   "properties": {
     "type": { "const": "feed-item" },
-    "schema_version": { "const": 2.0 },
+    "schema_version": { "const": 3.0 },
     "kind": { "enum": ["news", "newsletter"], "description": "decided by the fetch tool, never by a model; papers live in atlas-research-content" },
     "source_tool": { "const": "rss" },
     "newsletter_source": {

@@ -2,7 +2,7 @@
 id: feed-item/2026-08-15-building-an-ai-text-detector-from-scratch-fec51d95
 type: feed-item
 slug: 2026-08-15-building-an-ai-text-detector-from-scratch-fec51d95
-schema_version: 2.0
+schema_version: 3.0
 title: Building an AI Text Detector From Scratch
 kind: newsletter
 url: https://magazine.sebastianraschka.com/p/ai-detector-from-scratch
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original post and credit Sebastian Raschka
 fields:
   author: Sebastian Raschka, PhD
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

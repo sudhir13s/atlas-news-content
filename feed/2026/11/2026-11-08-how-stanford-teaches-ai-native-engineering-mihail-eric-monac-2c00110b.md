@@ -2,7 +2,7 @@
 id: feed-item/2026-11-08-how-stanford-teaches-ai-native-engineering-mihail-eric-monac-2c00110b
 type: feed-item
 slug: 2026-11-08-how-stanford-teaches-ai-native-engineering-mihail-eric-monac-2c00110b
-schema_version: 2.0
+schema_version: 3.0
 title: How Stanford Teaches AI-Native Engineering — Mihail Eric, Monaco
 kind: newsletter
 url: https://latent.space/p/cs146s
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original item and credit Latent Space.
 fields:
   author: swyx .ai
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

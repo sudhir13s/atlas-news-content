@@ -2,7 +2,7 @@
 id: feed-item/2026-11-11-gemini-decisions-api-8cfe95d5
 type: feed-item
 slug: 2026-11-11-gemini-decisions-api-8cfe95d5
-schema_version: 2.0
+schema_version: 3.0
 title: Gemini Decisions API
 kind: news
 url: https://simonwillison.net/2026/Nov/11/gemini-decisions-api
@@ -10,7 +10,6 @@ source: Simon Willison
 source_tool: rss
 published_at: '2026-11-11T22:03:25+00:00'
 relevance: 7
-quote: 'This new model API is almost identical to Jev: it supports the same three types of questions (yes/no, choice, and rubric-scoring) and even reuses Jev''s term "Noul" for a yes/no question.'
 credit: Public feed; link back to the original post and credit Simon Willison.
 fields:
   categories:
@@ -20,11 +19,15 @@ fields:
   - llm-release
   - jev
   - decision-models
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - 'This new model API is almost identical to Jev: it supports the same three types of questions (yes/no, choice, and rubric-scoring) and even reuses Jev''s term "Noul" for a yes/no question.'
 tags:
 - models
 - industry

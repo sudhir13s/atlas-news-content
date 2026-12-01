@@ -2,7 +2,7 @@
 id: feed-item/2026-11-13-ainews-jensen-huang-resigns-after-33-years-leading-nvidia-780c8c20
 type: feed-item
 slug: 2026-11-13-ainews-jensen-huang-resigns-after-33-years-leading-nvidia-780c8c20
-schema_version: 2.0
+schema_version: 3.0
 title: '[AINews] Jensen Huang resigns after 33 years leading NVIDIA'
 kind: newsletter
 url: https://latent.space/p/ainews-jensen-huang-resigns-after-33-years-leading-nvidia
@@ -16,9 +16,6 @@ fields:
   author: swyx .ai
   categories:
   - 'ainews: weekday roundups'
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:

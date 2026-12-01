@@ -2,7 +2,7 @@
 id: feed-item/2026-11-14-open-source-ai-without-jensen-0d9881f0
 type: feed-item
 slug: 2026-11-14-open-source-ai-without-jensen-0d9881f0
-schema_version: 2.0
+schema_version: 3.0
 title: Open-source AI without Jensen
 kind: news
 url: https://interconnects.ai/p/open-source-ai-without-jensen
@@ -10,16 +10,19 @@ source: Interconnects
 source_tool: rss
 published_at: '2026-11-14T12:23:15+00:00'
 relevance: 7
-quote: The resignation of Nvidia CEO Jensen Huang is a major setback for the US development of an open model ecosystem.
 credit: Public feed; link back to the original post and credit Nathan Lambert.
 fields:
   author: Nathan Lambert
   categories: []
-review:
-  score: 10.0
-generated_by:
-  job: news-digest
-  run_id: 4
+provenance:
+  generated_by:
+    job: news-digest
+    run_id: 4
+  review:
+    score: 10.0
+  quotes:
+    summary:
+    - The resignation of Nvidia CEO Jensen Huang is a major setback for the US development of an open model ecosystem.
 tags:
 - open-source
 - models

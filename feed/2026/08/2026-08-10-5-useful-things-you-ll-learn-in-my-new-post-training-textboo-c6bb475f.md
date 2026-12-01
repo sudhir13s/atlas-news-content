@@ -2,7 +2,7 @@
 id: feed-item/2026-08-10-5-useful-things-you-ll-learn-in-my-new-post-training-textboo-c6bb475f
 type: feed-item
 slug: 2026-08-10-5-useful-things-you-ll-learn-in-my-new-post-training-textboo-c6bb475f
-schema_version: 2.0
+schema_version: 3.0
 title: 5 useful things you'll learn in my new post-training textbook (shipping now!)
 kind: newsletter
 url: https://interconnects.ai/p/5-useful-things-youll-learn-in-my
@@ -14,9 +14,6 @@ credit: Public feed; link back to the original post and credit Nathan Lambert.
 fields:
   author: Nathan Lambert
   categories: []
-generated_by:
-  job: newsletter-sync
-  run_id: 19
 tags: []
 updated: '2026-11-20'
 sources:
